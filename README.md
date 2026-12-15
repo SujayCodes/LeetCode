@@ -10,6 +10,7 @@
 | [0037-sudoku-solver](https://github.com/SujayCodes/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/SujayCodes/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/SujayCodes/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/SujayCodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/SujayCodes/LeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/SujayCodes/LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/SujayCodes/LeetCode/tree/master/0054-spiral-matrix) |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SujayCodes/LeetCode/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/SujayCodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0435-non-overlapping-intervals](https://github.com/SujayCodes/LeetCode/tree/master/0435-non-overlapping-intervals) |
 ## Greedy
 |  |
@@ -100,6 +102,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SujayCodes/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/SujayCodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/SujayCodes/LeetCode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/SujayCodes/LeetCode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/SujayCodes/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -241,6 +244,11 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SujayCodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/SujayCodes/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/SujayCodes/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/SujayCodes/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
